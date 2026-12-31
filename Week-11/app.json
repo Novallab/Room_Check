@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "RoomCheck Week 11 - Sprint 09",
+    "slug": "roomcheck-week11",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1E40AF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.roomcheck.week11",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Digunakan untuk membaca sensor gerakan perangkat pada fitur inspeksi kamar.",
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.roomcheck.week11",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E40AF"
+      },
+      "permissions": [
+        "android.permission.BODY_SENSORS",
+        "android.permission.HIGH_SAMPLING_RATE_SENSORS",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-sensors",
+      [
+        "expo-notifications",
+        {
+          "color": "#1E40AF",
+          "defaultChannel": "pengumuman"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "GANTI-DENGAN-EAS-PROJECT-ID"
+      }
+    }
+  }
+}
