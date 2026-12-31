@@ -1,0 +1,18 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.apk
+*.aab
+*.ipa
+# File env lokal / berisi nilai pribadi (tidak untuk di-commit)
+.env.local
+.env*.local
+# Kunci & sertifikat
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist

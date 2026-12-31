@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "RoomCheck",
+    "slug": "roomcheck",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.roomcheck.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Digunakan untuk membaca sensor gerakan perangkat pada fitur inspeksi kamar.",
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.roomcheck.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E40AF"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sensors",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#1E40AF",
+          "defaultChannel": "pengumuman"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "RoomCheck memakai kamera untuk mengambil foto bukti kondisi kamar.",
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1E40AF"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "GANTI-DENGAN-EAS-PROJECT-ID"
+      }
+    }
+  }
+}
